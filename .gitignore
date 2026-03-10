@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.wdio/
+logs/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
+# dotenv
+.env
